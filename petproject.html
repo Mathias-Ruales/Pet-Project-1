@@ -1,0 +1,77 @@
+<html>
+  <head>
+      <h1 id="title">Intern application form</h1>
+      <link href="styles.css" rel="stylesheet">
+  </head>
+  <body>
+    <p id="description">Thank you for your interest in the internship. Please enter your information below so we can get in contact with you!</p>
+
+    <form id="survey-form"> 
+      <section>
+        <label for="name" id="name-label">Name</label><br>
+        <input class="textInput" id="name" type="text" placeholder="Enter your name" required><br>
+      </section>
+
+      <section>
+        <label for="email" id="email-label">Email</label><br>
+        <input class="textInput" id="email" type="email" placeholder="Enter your email" required><br>
+      </section>
+
+      <section>
+        <label for="number" id="number-label">Age</label><br>
+        <input class="textInput" id="number" type="number" placeholder="Enter your age" min=0 max=100><br>
+      </section>
+
+      <section>
+        <label for="dropdown" id="dropdown-label">Which of the following positions would you be applying for?</label><br>
+
+        <select class="dropDown" id="dropdown">
+          <option value="" disabled selected>Select an option</option>
+          <option>Frontend Dev</option>
+          <option>Backend Dev</option>
+          <option>Fullstack Dev</option>
+          <option>UI/UX Designer</option>
+        </select><br>
+      </section>
+
+      <section>
+        <label>If you are a student, have you passed 5th semester?</label><br>
+          <label for="radio1" class="options" id="radioOp1">
+          <input id="radio1" type="radio" name="Radio1" value="radio1">Yes</label><br>
+          <label for="radio2" class="options" id="radioOp2">
+          <input id="radio2" type="radio" name="Radio2" value="radio2">No</label><br>
+          <label for="radio3" class="options" id="radioOp3">
+          <input id="radio3" type="radio" name="Radio3" value="radio3">N/A</label><br>
+      </section>
+
+      <section>
+        <label>How did you come to hear about us?</label>
+        <label class="parenthesis"> (select all that apply)</label><br>
+
+        <label for="checkbox1" class="options" id="checkbox-1">
+          <input id="checkbox1" type="checkbox" name="Checkbox1" value="checkbox1">Social Media</label><br>
+
+        <label for="checkbox2" class="options" id="checkbox-2">
+          <input id="checkbox2" type="checkbox" name="Checkbox2" value="checkbox2">Job Fair</label><br>
+
+        <label for="checkbox3" class="options" id="checkbox-3">
+          <input id="checkbox3" type="checkbox" name="Checkbox3" value="checkbox3">A friend/family member</label><br>
+
+        <label for="checkbox4" class="options" id="checkbox-4">
+          <input id="checkbox4" type="checkbox" name="Checkbox4" value="checkbox4">LinkedIn</label><br>
+
+        <label for="checkbox5" class="options" id="checkbox-5">
+          <input id="checkbox5" type="checkbox" name="Checkbox5" value="checkbox5">Other</label><br>
+      </section>
+      
+      <section>
+        <label for="textarea">Give a brief explanation as to why you'd be a good fit for this position.</label><br>
+
+        <textarea class="textInput" id="textarea"placeholder="Enter your answer here"></textarea><br>
+      </section>
+
+
+      <input id="submit" type="submit" name="submit" value="Submit">
+    </form>
+  </body>
+</html>
